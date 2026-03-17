@@ -1,0 +1,2 @@
+# openclaw-skills
+make power
